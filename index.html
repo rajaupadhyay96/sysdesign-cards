@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>System Design Cards</title>
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SD Cards">
+<meta name="theme-color" content="#111827">
+<link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <select id="section" aria-label="Section"></select>
+  <select id="filter" aria-label="Which cards">
+    <option value="due">Due for review</option>
+    <option value="core">Must-know only</option>
+    <option value="high">High-priority lessons</option>
+    <option value="all">All cards</option>
+  </select>
+</header>
+<div id="status"></div>
+<main>
+  <div id="card" role="button" tabindex="0">
+    <div id="meta"></div>
+    <div id="q"></div>
+    <div id="a" hidden></div>
+    <div id="hint">Tap to show answer</div>
+  </div>
+  <a id="link" target="_blank" rel="noopener">Read more on AlgoMaster ↗</a>
+</main>
+<footer>
+  <button id="again">Again</button>
+  <button id="good">Got it</button>
+</footer>
+<script src="cards.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
